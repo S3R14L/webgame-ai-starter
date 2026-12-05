@@ -1,0 +1,29 @@
+# Dependencies (the template has none, but tools you add might)
+node_modules/
+
+# Build / export output
+dist/
+build/
+*.zip
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Claude Code: personal settings stay local, shared agents are committed
+.claude/settings.local.json
+.claude/worktrees/
+
+# Editors and OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="description" content="Orbit Pop: a one-screen arcade game built with webgame-ai-starter (HTML5 Canvas, zero build step).">
+  <meta name="theme-color" content="#0b0618">
+  <title>Orbit Pop | webgame-ai-starter</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='26' fill='%237c5cff'/%3E%3Ccircle cx='24' cy='22' r='7' fill='%23fff' opacity='.6'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+  <canvas id="game" aria-label="Orbit Pop game"></canvas>
+
+  <button id="mute-btn" type="button" aria-label="Mute sound" aria-pressed="false" title="Mute (M)">
+    <svg class="icon-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>
+    <svg class="icon-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4zm12.6 3 2.7-2.7-1.4-1.4-2.7 2.7-2.7-2.7-1.4 1.4 2.7 2.7-2.7 2.7 1.4 1.4 2.7-2.7 2.7 2.7 1.4-1.4z"/></svg>
+  </button>
+
+  <div id="loading" role="status">Loading&hellip;</div>
+  <noscript><p class="noscript">This game needs JavaScript enabled.</p></noscript>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
