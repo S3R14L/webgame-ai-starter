@@ -1,0 +1,14 @@
+{
+  "name": "webgame-ai-starter",
+  "version": "0.1.0",
+  "description": "Zero-build HTML5 Canvas starter for web portal games (Poki, CrazyGames) with an AI-assisted Claude Code workflow.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "start": "node scripts/serve.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
